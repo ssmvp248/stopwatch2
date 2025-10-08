@@ -1,0 +1,82 @@
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 300px;
+  height: 200px;
+  border-radius: 24px;
+  background-color: rgb(181, 181, 181);
+}
+.display{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.min, .sec{
+  background-color: rgb(245, 245, 245);
+  border-radius: 20px;
+  height: 80px;
+  width: 80px;
+  font-size: 60px;
+  font-family: arial;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mid{
+  font-size: 100px;
+}
+
+.buttons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 10px;
+}
+
+.button-start{
+  padding: 10px 15px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  background-color: green;
+  transition: all 0.15s;
+}
+.button-stop{
+  padding: 10px 15px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  background-color: red;
+  transition: all 0.15s;
+}
+.button-reset{
+  padding: 10px 15px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  background-color: black;
+  transition: all 0.15s;
+}
+
+.button-start:hover, .button-stop:hover, .button-reset:hover{
+  transform: scale(1.1);
+}
+
+.button-start:active, .button-stop:active, .button-reset:active{
+  transform: scale(1);
+}
